@@ -1,0 +1,270 @@
+{
+  "updatedAt": "2026-12-12T16:47:43.863Z",
+  "forecasts": {
+    "2026-12-12": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "ZW",
+          "max_wind_speed_kts": 12,
+          "wind_gusts_kts": 16,
+          "wave_height_m": 0
+        },
+        {
+          "direction": "W",
+          "max_wind_speed_kts": 14,
+          "wind_gusts_kts": 16,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0112"
+        },
+        {
+          "HW": "0534"
+        },
+        {
+          "LW": "1324"
+        },
+        {
+          "HW": "1743"
+        }
+      ]
+    },
+    "2026-12-13": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "NW",
+          "max_wind_speed_kts": 21,
+          "wind_gusts_kts": 28,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0140"
+        },
+        {
+          "HW": "0606"
+        },
+        {
+          "LW": "1357"
+        },
+        {
+          "HW": "1818"
+        }
+      ]
+    },
+    "2026-12-14": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "ZW",
+          "max_wind_speed_kts": 14,
+          "wind_gusts_kts": 23,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0215"
+        },
+        {
+          "HW": "0640"
+        },
+        {
+          "LW": "1434"
+        },
+        {
+          "HW": "1854"
+        }
+      ]
+    },
+    "2026-12-15": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "ZW",
+          "max_wind_speed_kts": 12,
+          "wind_gusts_kts": 23,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0254"
+        },
+        {
+          "HW": "0716"
+        },
+        {
+          "LW": "1514"
+        },
+        {
+          "HW": "1932"
+        }
+      ]
+    },
+    "2026-12-16": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "Z",
+          "max_wind_speed_kts": 12,
+          "wind_gusts_kts": 22,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0336"
+        },
+        {
+          "HW": "0758"
+        },
+        {
+          "LW": "1559"
+        },
+        {
+          "HW": "2020"
+        }
+      ]
+    },
+    "2026-12-17": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "Z",
+          "max_wind_speed_kts": 21,
+          "wind_gusts_kts": 33,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0423"
+        },
+        {
+          "HW": "0851"
+        },
+        {
+          "LW": "1651"
+        },
+        {
+          "HW": "2124"
+        }
+      ]
+    },
+    "2026-12-18": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "Z",
+          "max_wind_speed_kts": 23,
+          "wind_gusts_kts": 36,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0520"
+        },
+        {
+          "HW": "0956"
+        },
+        {
+          "LW": "1754"
+        },
+        {
+          "HW": "2234"
+        }
+      ]
+    },
+    "2026-12-19": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "ZW",
+          "max_wind_speed_kts": 27,
+          "wind_gusts_kts": 39,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0631"
+        },
+        {
+          "HW": "1104"
+        },
+        {
+          "LW": "1900"
+        },
+        {
+          "HW": "2340"
+        }
+      ]
+    },
+    "2026-12-20": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "ZW",
+          "max_wind_speed_kts": 31,
+          "wind_gusts_kts": 40,
+          "wave_height_m": 0
+        },
+        {
+          "direction": "W",
+          "max_wind_speed_kts": 29,
+          "wind_gusts_kts": 36,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "LW": "0745"
+        },
+        {
+          "HW": "1210"
+        },
+        {
+          "LW": "2001"
+        }
+      ]
+    },
+    "2026-12-21": {
+      "max_wave_height_m": 0,
+      "wind_summary": [
+        {
+          "direction": "W",
+          "max_wind_speed_kts": 9,
+          "wind_gusts_kts": 15,
+          "wave_height_m": 0
+        },
+        {
+          "direction": "NW",
+          "max_wind_speed_kts": 17,
+          "wind_gusts_kts": 25,
+          "wave_height_m": 0
+        }
+      ],
+      "tides": [
+        {
+          "HW": "0044"
+        },
+        {
+          "LW": "0853"
+        },
+        {
+          "HW": "1310"
+        },
+        {
+          "LW": "2100"
+        }
+      ]
+    }
+  }
+}
